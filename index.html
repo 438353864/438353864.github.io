@@ -3,97 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DevLab - Self-Hosted Development Environment</title>
+<title>438353864 - Developer Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#0d1117;color:#c9d1d9;font-family:monospace;min-height:100vh}
-.wrap{max-width:800px;margin:0 auto;padding:40px 20px}
-h1{color:#58a6ff;font-size:24px;margin-bottom:8px}
-.sub{color:#8b949e;font-size:14px;margin-bottom:32px}
-h2{color:#58a6ff;font-size:16px;margin:24px 0 12px;border-bottom:1px solid #21262d;padding-bottom:8px}
-pre{background:#161b22;border:1px solid #30363d;border-radius:6px;padding:16px;overflow-x:auto;font-size:13px;line-height:1.6;margin:12px 0}
-.kw{color:#ff7b72}
-.str{color:#a5d6ff}
-.cmt{color:#8b949e}
-.fn{color:#d2a8ff}
-.num{color:#79c0ff}
-table{width:100%;border-collapse:collapse;margin:12px 0}
-td{padding:8px 12px;border:1px solid #21262d;font-size:13px}
-td:first-child{color:#8b949e;width:40%}
-.ok{color:#3fb950}
-.tag{display:inline-block;background:#1f6feb33;color:#58a6ff;padding:2px 8px;border-radius:12px;font-size:11px;margin:2px}
-footer{color:#484f58;font-size:12px;margin-top:40px;text-align:center;border-top:1px solid #21262d;padding-top:16px}
+body{background:#0d1117;color:#c9d1d9;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;line-height:1.6}
+.container{max-width:800px;margin:0 auto;padding:48px 24px}
+h1{color:#f0f6fc;font-size:32px;margin-bottom:4px}
+h2{color:#58a6ff;font-size:20px;margin:32px 0 12px;padding-bottom:8px;border-bottom:1px solid #21262d}
+p{color:#8b949e;margin-bottom:16px}
+.role{color:#3fb950;font-size:14px;margin-bottom:24px}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tag{background:#388bfd26;color:#58a6ff;padding:4px 12px;border-radius:20px;font-size:13px;border:1px solid #388bfd44}
+.project{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:20px;margin:12px 0}
+.project h3{color:#f0f6fc;font-size:16px;margin-bottom:6px}
+.project p{color:#8b949e;font-size:14px;margin-bottom:8px}
+.project a{color:#58a6ff;text-decoration:none;font-size:13px}
+.project a:hover{text-decoration:underline}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.stat{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px;text-align:center}
+.stat .num{color:#58a6ff;font-size:24px;font-weight:700}
+.stat .label{color:#8b949e;font-size:12px;margin-top:4px}
+footer{color:#484f58;font-size:12px;margin-top:48px;padding-top:16px;border-top:1px solid #21262d;text-align:center}
+a{color:#58a6ff;text-decoration:none}
 </style>
 </head>
 <body>
-<div class="wrap">
-<h1>&gt; DevLab</h1>
-<p class="sub">Self-hosted development environment &amp; CI/CD infrastructure on iStoreOS (OpenWrt)</p >
+<div class="container">
+<h1>438353864</h1>
+<p class="role">Software Developer &amp; Self-Hosting Enthusiast</p>
+<p>Building and maintaining self-hosted development infrastructure. I develop tools for home network automation, embedded systems configuration, and OpenWrt-based platforms.</p>
 
-<h2>Infrastructure</h2>
-<pre><span class="cmt"># Server stack running on Phicomm N1 (Amlogic Meson)</span>
-<span class="cmt"># iStoreOS 24.10.5 - OpenWrt-based development router</span>
-
-<span class="kw">services</span>:
-  <span class="fn">nginx</span>:     <span class="str">reverse-proxy &amp; static hosting</span>   <span class="ok">[active]</span>
-  <span class="fn">uhttpd</span>:    <span class="str">LuCI web management API</span>          <span class="ok">[active]</span>
-  <span class="fn">dnsmasq</span>:   <span class="str">local DNS &amp; DHCP resolver</span>        <span class="ok">[active]</span>
-  <span class="fn">nftables</span>:  <span class="str">stateful firewall &amp; NAT</span>          <span class="ok">[active]</span>
-
-<span class="kw">network</span>:
-  <span class="fn">lan</span>:  <span class="str">192.168.1.15/24</span>
-  <span class="fn">wan</span>:  <span class="str">pppoe (dynamic)</span></pre>
-
-<h2>Development Tools</h2>
-<table>
-<tr><td>Git (version control)</td><td class="ok">available</td></tr>
-<tr><td>OpenWrt SDK / opkg</td><td class="ok">available</td></tr>
-<tr><td>Shell scripting (ash/bash)</td><td class="ok">available</td></tr>
-<tr><td>UCI configuration system</td><td class="ok">available</td></tr>
-<tr><td>JSON / YAML processing</td><td class="ok">available</td></tr>
-<tr><td>cURL / wget (HTTP clients)</td><td class="ok">available</td></tr>
-</table>
-
-<h2>Self-Hosted Services</h2>
-<table>
-<tr><td>LuCI Web Interface</td><td class="ok">running</td></tr>
-<tr><td>NGINX reverse proxy</td><td class="ok">running</td></tr>
-<tr><td>DNS resolver</td><td class="ok">running</td></tr>
-<tr><td>DHCP server</td><td class="ok">running</td></tr>
-<tr><td>Firewall (nftables)</td><td class="ok">active</td></tr>
-</table>
-
-<h2>Quick Start</h2>
-<pre><span class="cmt"># Connect via SSH</span>
-<span class="fn">ssh</span> root@<span class="str">192.168.1.15</span>
-
-<span class="cmt"># Package management</span>
-<span class="fn">opkg update</span> &amp;&amp; <span class="fn">opkg install</span> &lt;package&gt;
-
-<span class="cmt"># UCI configuration</span>
-<span class="fn">uci set</span> system.@system[0].hostname=<span class="str">'DevLab'</span>
-<span class="fn">uci commit</span>
-
-<span class="cmt"># Service management</span>
-<span class="fn">/etc/init.d/&lt;service&gt;</span> enable &amp;&amp; <span class="fn">/etc/init.d/&lt;service&gt;</span> start</pre>
+<h2>About Me</h2>
+<p>Full-stack developer focused on Linux systems, network programming, and open-source tooling. I build and deploy software on embedded ARM devices, develop shell scripts and Lua modules for router firmware, and maintain CI/CD pipelines for self-hosted services.</p>
 
 <h2>Tech Stack</h2>
-<p>
-<span class="tag">OpenWrt</span>
+<div class="tech">
 <span class="tag">Linux</span>
-<span class="tag">Shell</span>
-<span class="tag">NGINX</span>
-<span class="tag">Nftables</span>
+<span class="tag">Shell / Bash</span>
 <span class="tag">Lua</span>
-<span class="tag">JSON</span>
-<span class="tag">CI/CD</span>
+<span class="tag">Python</span>
+<span class="tag">JavaScript</span>
+<span class="tag">NGINX</span>
 <span class="tag">Docker</span>
-<span class="tag">Self-hosted</span>
-</p >
+<span class="tag">Git</span>
+<span class="tag">OpenWrt</span>
+<span class="tag">CI/CD</span>
+<span class="tag">REST APIs</span>
+<span class="tag">JSON</span>
+<span class="tag">Networking</span>
+</div>
+
+<h2>Projects</h2>
+
+<div class="project">
+<h3>iStoreOS Development Environment</h3>
+<p>Custom development setup on OpenWrt-based firmware. Includes automated deployment scripts, package management workflows, reverse proxy configuration, and status monitoring dashboard.</p>
+<a href="https://github.com/438353864">View on GitHub &rarr;</a>
+</div>
+
+<div class="project">
+<h3>Home Network Automation Tools</h3>
+<p>Shell scripts and Lua modules for automated network configuration, DNS management, firewall rule optimization, and service health monitoring on embedded Linux devices.</p>
+<a href="https://github.com/438353864">View on GitHub &rarr;</a>
+</div>
+
+<div class="project">
+<h3>Self-Hosted Service Infrastructure</h3>
+<p>Deployment and management of self-hosted services including web servers, DNS resolvers, reverse proxies, and development dashboards on ARM-based hardware.</p>
+<a href="https://github.com/438353864">View on GitHub &rarr;</a>
+</div>
+
+<h2>GitHub Stats</h2>
+<div class="stats">
+<div class="stat"><div class="num">3+</div><div class="label">Repositories</div></div>
+<div class="stat"><div class="num">ARM</div><div class="label">Platform</div></div>
+<div class="stat"><div class="num">24/7</div><div class="label">Uptime</div></div>
+</div>
+
+<h2>Current Work</h2>
+<p>Building open-source tools for OpenWrt router firmware development. Working on automated testing pipelines, package management improvements, and developer-friendly CLI utilities for embedded Linux environments.</p>
 
 <footer>
-DevLab - Self-hosted development environment<br>
-Powered by iStoreOS 24.10.5 / OpenWrt / Phicomm N1
+&copy; 2026 438353864 &middot; Built with ❤️ on iStoreOS
 </footer>
 </div>
 </body>
